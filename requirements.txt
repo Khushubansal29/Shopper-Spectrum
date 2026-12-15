@@ -10,3 +10,4 @@ openpyxl
 xlrd
 notebook
 ipykernel
+plotly
